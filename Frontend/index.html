@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrafficSense - Smart Traffic Reporting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🚦 TrafficSense - Smart city</h1>
+        <p>Smart Traffic Reporting System</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Report. Track. Improve.</h2>
+            <p>Help make our roads safer and smarter.</p>
+        </section>
+
+        <section class="report-section">
+            <h2>Report an Incident</h2>
+
+            <form id="incidentForm">
+                <label>Incident Type</label>
+                <select id="type" required>
+                    <option value="">Select incident</option>
+                    <option>Traffic Congestion</option>
+                    <option>Road Damage</option>
+                    <option>Accident</option>
+                </select>
+
+                <label>Location</label>
+                <input type="text" id="location"
+                    placeholder="Enter location" required>
+
+                <label>Description</label>
+                <textarea id="description"
+                    placeholder="Describe the incident"
+                    required></textarea>
+
+                <button type="submit">Submit Report</button>
+            </form>
+        </section>
+
+        <section class="incidents-section">
+            <h2>Reported Incidents</h2>
+            <div id="incidentList">
+                <p>No incidents reported yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>TrafficSense © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
